@@ -13,4 +13,4 @@ System Analysis, and Frontend.
 ## Projects
 
 - ☕ [Coffee Shop Management System]()
-- 🎓 [Student Tracking System]()
+- 🎓 [Student Tracking System](https://github.com/chutikanruangskul/student-tracking-system)
